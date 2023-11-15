@@ -1,5 +1,5 @@
 # Documento del proyecto
-* Grupo: 1
+* Grupo: 1 
 * Curso escolar: 2023/24
 * Asignatura: Evolución y Gestión de la Configuración
 
