@@ -6,7 +6,9 @@ Se entiende como incidencia cualquier desviación o problema que afecte el funci
 # Procedimiento
 ## Registro de incidencia
 Un miembro del equipo creará una issue con el formato:
+
 **feat: Added authentication funcionality** si se ha añadido una nueva funcionalidad.
+
 **fix: Fixed slow loading bug on home page** si se ha modificado una funcionalidad.
 
 ## Resolución de incidencia
