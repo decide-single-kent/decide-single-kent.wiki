@@ -19,5 +19,5 @@ A continuación se facilitan los enlaces a los documentos del proyecto:
 * [Diario de equipo](https://github.com/decide-single-kent/decide-single-kent/wiki/Diario-de-equipo)
 * [Documentación del equipo]()
 * [Gestión de incidencias](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-de-incidencias)
-* [Gestión de código]()
+* [Gestión de código](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
 * [Gestión de la construcción]()
