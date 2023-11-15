@@ -2,14 +2,15 @@
 Este proyecto se va a encargar de evolucionar el software de decide y los miembros
 del equipo son:
 
+## Miembros del equipo
 
-| Nombre  |
-| ---  |
-| Carlos del Río Pérez |
-| Álvaro Castellano Alonso |
-| Gabriel Vidal Tévar |
-| Ronald Alexander Montoya Albitres |
-| Mohanad JD Abulatifa |
+| Miembro | Implicación |
+| ------------- | ------------- |
+| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) | - |
+| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) | - |
+| [DEL RÍO PÉREZ, CARLOS](https://github.com/carlosdelrioperez) | - |
+| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) | - |
+| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) | - |
 
 
 ## Documentación
