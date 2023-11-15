@@ -87,11 +87,11 @@
 
   | Miembro | Subsistema | Funcionalidad |
 | ------------- | ------------- | ------------- | 
-| [ABULATIFA, MOHANAD JD ]() | Autenticación | Autenticación por email.|
-| [CASTELLANO ALONSO, ÁLVARO]() | Visualización de resultados | Pintado de gráficas y estudio de datos.|
-| [DEL RÍO PÉREZ, CARLOS]() | Visualización de resultados | Mostrar información relevante en tiempo real.|
-| [MONTOYA ALBITRES, RONALD ALEXANDER]() | Documentación | Completar documentación de todas las clases y funciones.|
-| [VIDAL TÉVAR, GABRIEL]() | Traducciones | Traducir la interfaz al español. |
+| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) | Autenticación | Autenticación por email.|
+| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) | Visualización de resultados | Pintado de gráficas y estudio de datos.|
+| [DEL RÍO PÉREZ, CARLOS](https://github.com/carlosdelrioperez) | Visualización de resultados | Mostrar información relevante en tiempo real.|
+| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) | Documentación | Completar documentación de todas las clases y funciones.|
+| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) | Traducciones | Traducir la interfaz al español. |
 
 
 ## ACTA 2023-04
