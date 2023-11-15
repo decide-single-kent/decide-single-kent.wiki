@@ -6,11 +6,11 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [ABULATIFA, MOHANAD JD ](https://github.com/albertsalazar) | - |
-| [CASTELLANO ALONSO, ÁLVARO]() | - |
-| [DEL RÍO PÉREZ, CARLOS]() | - |
-| [MONTOYA ALBITRES, RONALD ALEXANDER]() | - |
-| [VIDAL TÉVAR, GABRIEL]() | - |
+| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) | - |
+| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) | - |
+| [DEL RÍO PÉREZ, CARLOS](https://github.com/carlosdelrioperez) | - |
+| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) | - |
+| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) | - |
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-single-kent/decide-single-kent) 
