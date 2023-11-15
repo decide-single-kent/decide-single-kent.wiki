@@ -4,13 +4,13 @@ del equipo son:
 
 ## Miembros del equipo
 
-| Miembro | Implicación |
-| ------------- | ------------- |
-| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) | - |
-| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) | - |
-| [DEL RÍO PÉREZ, CARLOS](https://github.com/carlosdelrioperez) | - |
-| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) | - |
-| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) | - |
+| Miembro |
+| ------------- |
+| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) |
+| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) |
+| [DEL RÍO PÉREZ, CARLOS](https://github.com/carlosdelrioperez) |
+| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) |
+| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) |
 
 
 ## Documentación
