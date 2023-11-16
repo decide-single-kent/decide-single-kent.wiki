@@ -20,4 +20,4 @@ A continuación se facilitan los enlaces a los documentos del proyecto:
 * [Documentación del equipo](https://github.com/decide-single-kent/decide-single-kent/wiki/Documento-del-proyecto)
 * [Gestión de incidencias](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-de-incidencias)
 * [Gestión de código](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-del-c%C3%B3digo)
-* [Gestión de la construcción]()
+* [Gestión de la construcción](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-de-la-construcci%C3%B3n)
