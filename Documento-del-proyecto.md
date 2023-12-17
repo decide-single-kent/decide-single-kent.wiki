@@ -28,7 +28,7 @@
 
 
 ## Descripción del sistema<a name="id3"></a>
-Decide es una plataforma de voto electrónico seguro, que cumple una serie de garantías básicas, como la anonimidad y el secreto del voto. Está formado por varios módulos o subsistemas independientes conectados mediante API, simplificando los problemas y permitiendo la extensión en cualquier tecnología. Además, es un sistema de software libre con el código en GitHub (https://github.com/pabramber/decide-part-chiclana).
+Decide es una plataforma de voto electrónico seguro, que cumple una serie de garantías básicas, como la anonimidad y el secreto del voto. Está formado por varios módulos o subsistemas independientes conectados mediante API, simplificando los problemas y permitiendo la extensión en cualquier tecnología. Además, es un sistema de software libre con el código en GitHub (https://github.com/decide-single-kent/decide-single-kent.git).
 
 Cada subsistema se encarga de una tarea concreta en el sistema de voto, aunque puede haber tareas que impliquen la coordinación entre dos o más subsistemas. Estos subsistemas son:
 * **Base:** Es el encargado de las funcionalidades comunes, teniendo un comportamiento similar al de una librería.
@@ -46,11 +46,28 @@ A continuación, se muestra un esquema con la relación simplificada de cada sub
 [Esquema de subsistemas ]()
 
 ### Cambios desarrollados para el proyecto:  
-Con decide-part-chiclana-2 hemos llevado a cabo una evolución del proyecto Decide descrito anteriormente. Los cambios han sido realizados en los módulos de autenticación, post-procesado y visualización, desarrollando las siguientes funcionalidades:  
+Con decide-single-kent hemos llevado a cabo una evolución del proyecto Decide descrito anteriormente. Los cambios han sido realizados en los módulos de core, voting , comentarios , booth, census y visualizer, desarrollando las siguientes funcionalidades:  
 1. **Autenticación y registro a través de htmls.** Se han creado vistas estáticas con las que te puedes logar y registrar, de forma que se validan distintas restricciones en estos formularios.
 
-## Visión global del proceso de desarrollo<a name="id4"></a>
-Para desarrollar el proyecto, se realizo una repartición de las tareas sugeridas en la wiki, que son las tareas que están asignadas en la tabla de proyecto.
+2. **Autenticación a través de htmls usando Google.** Se han creado vistas estáticas con las que te puedes logar usando tu correo electrónico de google , de forma que se validan distintas restricciones en estos formularios.
+
+3. **Pagina base.** Se ha desarrollado una página base para la web donde se visualizan botones que dirigen a otras funcionalidades disponibles.
+
+4. **Vista de votaciones asignadas a los usuarios.** Se ha implementado una vista que muestra las votaciones asignadas a los usuarios, permitiéndoles acceder fácilmente a esta información.
+
+5. **Notificación mediante correo electrónico** al asignar una votación Se ha configurado un sistema automático de notificación por correo electrónico que informa a los usuarios cuando se les asigna una votación.
+
+6. **Comentarios con sistema de detección de palabras inapropiadas** Se ha integrado un sistema de comentarios como forma para los usuarios para opinar sobre los resultados de las votaciónes y intercambiar ideas y se ha integrado un sisteama de reportar y de detección de palabras inapropiadas en los comentarios, permitiendo la identificación y posible eliminación de comentarios ofensivos.
+
+7. **Vista de votaciones finalizadas** Se ha creado una vista dedicada para visualizar las votaciones que han finalizado, ofreciendo un resumen de los resultados obtenidos.
+
+8. **Traducción de la interfaz a francés y español** Se ha implementado la funcionalidad de traducción de la interfaz a tres idiomas: inglés, francés y español, proporcionando una experiencia multilingüe.
+
+9. **Modificación en la visualización de resultados con gráfica de barras.** Se ha mejorado la visualización de los resultados mediante la adición de una gráfica de barras, ofreciendo una representación gráfica más intuitiva.
+
+10. **Vista para crear una votación.** Se ha desarrollado una vista dedicada para facilitar la creación de nuevas votaciones, simplificando el proceso para los usuarios.
+
+11. **Implementación de tests para varias funcionalidades.** Se han creado tests para evaluar y garantizar el correcto funcionamiento de diversas funcionalidades implementadas en el sistema.
 
 Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
 * **WhatsApp:** Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto.  
