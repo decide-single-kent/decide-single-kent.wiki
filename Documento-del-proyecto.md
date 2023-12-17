@@ -32,6 +32,8 @@ Decide es una plataforma de voto electrónico seguro, que cumple una serie de ga
 Cada subsistema se encarga de una tarea concreta en el sistema de voto, aunque puede haber tareas que impliquen la coordinación entre dos o más subsistemas. Estos subsistemas son:
 * **Base:** Es el encargado de las funcionalidades comunes, teniendo un comportamiento similar al de una librería.
 * **Autenticación:** Es el encargado de autenticar a los votantes, de manera que no vote más de una vez o de que el votante puede votar en esa votación.
+* **comentarios:**
+* **core:**
 * **Censo:** Es el encargado de controlar quién puede votar y quién no y quien lo ha hecho o no. Está relacionado con la autenticación, pero no es lo mismo, el censo es la autorización para votar en una votación en concreto, es decir, puede estar autorizado a entrar en el sistema a través de la autenticación, pero puede que no tengas autorización para votar en una determinada votación.
 * **Votación:** Es el encargado de definir las preguntas y sus opciones.
 * **Cabina de votación:** Es el encargado de la interfaz para votar, permitiendo al votante votar de la forma más sencilla posible.
