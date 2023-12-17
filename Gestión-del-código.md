@@ -6,9 +6,13 @@ La estructura del repositorio será la siguiente:<br>
 **RAMAS**<br>
 Las ramas estarán en ingles, siguiendo uma estructura que ahora detallaremos:
 
-* **Una rama develop:** Con nombre de rama -> develop <br>En la que estarán todos los incrementos funcionales de las ramas de cada funcionalidad ya terminados. Finalmente, esta rama se mergeará con la rama master, en la que se volcará el proyecto con todas sus funcioanlidades operativas. esta rama recibirá merges únicamente desde las ramas de las funcionalidades. 
+* **Una rama epic:** Con nombre de rama -> epic <br>En la que estarán todos los incrementos funcionales de las ramas de cada funcionalidad con algunos tests. Finalmente, esta rama se mergeará con la rama develop, en la que se volcará el proyecto con todas sus funcioanlidades operativas. esta rama recibirá merges únicamente desde las ramas de las funcionalidades. 
+
+* **Una rama develop:** Con nombre de rama -> develop <br>En la que estarán todos los incrementos funcionales de las ramas de cada funcionalidad ya terminados con todos los tests implementados como una versión estable del codigo. Finalmente, esta rama se mergeará con la rama master, en la que se volcará el proyecto con todas sus funcioanlidades operativas. esta rama recibirá merges únicamente desde las epic. 
+
 * **Una rama master:** Con nombre de rama -> master <br>En la cual está la versión estable de la aplicación y únicamente recibirá merges desde la rama develop.
-* **Ramas de las funcionalidades:** Ramas que siguen la estructura -> feature/#issue-nombre_de_la_issue. <br>Cada miembro creará su rama correspondiente a su issue, de forma que cada issue trenga una rama distinta. Finalmente, una vez resuelta esa issue, la rama será mergeada a develop tras una pull request. Ejemplo: feature/2-Achievements_module_implementations
+
+* **Ramas de las funcionalidades:** Ramas que siguen la estructura -> feature/#issue-nombre_de_la_issue. <br>Cada miembro creará su rama correspondiente a su issue, de forma que cada issue trenga una rama distinta. Finalmente, una vez resuelta esa issue, la rama será mergeada a epic tras una pull request. Ejemplo: feature/2-Achievements_module_implementations
 
 
 
