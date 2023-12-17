@@ -126,5 +126,24 @@ Las herramientas usadas han sido:
 * Selenium IDE: como extensión para grabar los pasos de los tests de vistas
 
 ## Conclusiones <a name="id6">
+En conclusión, el sistema ha experimentado un significativo desarrollo y expansión para mejorar la experiencia del usuario y ofrecer nuevas funcionalidades. A continuación, se resumen algunas conclusiones clave:
+
+Ampliación de Funcionalidades: La adición de nuevas funcionalidades, como la detección de palabras inapropiadas, notificaciones por correo electrónico y mejoras en la visualización de resultados, ha enriquecido la plataforma y proporcionado a los usuarios herramientas más efectivas.
+
+Multilingüismo: La capacidad de traducir la interfaz a múltiples idiomas (inglés, francés y español) ha contribuido a la accesibilidad global de la plataforma, permitiendo a los usuarios interactuar en su idioma preferido.
+
+Facilidad de Uso: La creación de vistas dedicadas, como la vista de votaciones asignadas y la vista para crear una votación, ha mejorado la usabilidad, haciendo que las acciones específicas sean más accesibles para los usuarios.
+
+Integración de Pruebas: La implementación de tests ha fortalecido la estabilidad y fiabilidad del sistema, asegurando que las nuevas funcionalidades y modificaciones no introduzcan errores inesperados.
+
+
+Estas mejoras representan un compromiso continuo con la calidad y la satisfacción del usuario en el sistema, estableciendo una base sólida para futuras expansiones y optimizaciones.
+
+
+
+
+
+
+
 </a>
 
