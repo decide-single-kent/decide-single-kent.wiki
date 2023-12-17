@@ -196,7 +196,6 @@ Lunes 27/11/ -> sala de la biblioteca
 * Asistentes: 
   * MOHANAD JD ABULATIFA
   * ÁLVARO CASTELLANO ALONSO
-  * CARLOS DEL RÍO PÉREZ
   * RONALD ALEXANDER MONTOYA ALBITRES 
   * GABRIEL VIDAL TÉVAR
 * Acuerdos tomados:
