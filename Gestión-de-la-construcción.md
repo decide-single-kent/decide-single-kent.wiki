@@ -45,7 +45,7 @@ Para el desarrollo del código, el equipo utiliza Visual Studio Code, un editor 
 
 ## Discord
 
-CDiscord se emplea como plataforma para las reuniones y la comunicación en tiempo real del equipo.
+Discord se emplea como plataforma para las reuniones y la comunicación en tiempo real del equipo.
 
 
 ## Google Drive
