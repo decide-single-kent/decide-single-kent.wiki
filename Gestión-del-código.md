@@ -1,7 +1,7 @@
 # Gestión del código
 ## Gestión del código fuente
 La estructura del repositorio será la siguiente:<br>
-![image](https://github.com/decide-single-kent/decide-single-kent/blob/develop/resources/network_diagram.png?raw=true)
+![image](https://github.com/decide-single-kent/decide-single-kent/blob/epic/resources/branch_structure.drawio.png?raw=true)
 
 **RAMAS**<br>
 Las ramas estarán en ingles, siguiendo uma estructura que ahora detallaremos:
