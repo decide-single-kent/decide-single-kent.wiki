@@ -22,8 +22,7 @@ Como medida principal, las dependencias del proyecto se detallarán en el archiv
 **Librerías externas**
 Se ha hecho uso de bibliotecas de CSS para varios módulos.
    
-Para poder incluir dependencias en el requirements.txt e incluir CSS en la aplicación, se ha debido seguir una gestión de incidencias.
-Como se indica en la parte de [Gestión de incidencias](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-de-incidencias).
+
 
 ### 2. Empaquetado <a name="2"></a>
 A través del workflow release creamos directamente las entregas y el empaquetado.
