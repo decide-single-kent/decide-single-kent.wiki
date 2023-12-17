@@ -63,7 +63,7 @@ Con decide-single-kent hemos llevado a cabo una evolución del proyecto Decide d
 
 7. **Vista de votaciones finalizadas** Se ha creado una vista dedicada para visualizar las votaciones que han finalizado, ofreciendo un resumen de los resultados obtenidos.
 
-8. **Traducción de la interfaz a francés y español** Se ha implementado la funcionalidad de traducción de la interfaz a tres idiomas: inglés, francés y español, proporcionando una experiencia multilingüe.
+8. **Traducción de la interfaz a inglés, francés y español** Se ha implementado la funcionalidad de traducción de la interfaz a tres idiomas: inglés, francés y español, proporcionando una experiencia multilingüe.
 
 9. **Modificación en la visualización de resultados con gráfica de barras.** Se ha mejorado la visualización de los resultados mediante la adición de una gráfica de barras, ofreciendo una representación gráfica más intuitiva.
 
@@ -98,7 +98,7 @@ Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y có
 6. A continuación, se siguen los pasos para integrar los cambios según la sección "Gestión del código fuente".
 
 ## Entorno de desarrollo<a name="id4">
-</a>Todos los miembros de decide-single-kent han usado el mismo entorno de desarrllo con algunas variaciones. 3 de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. y el último miembro usa codespace que ofrece github para gestión de codigo en la nube. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
+</a>Todos los miembros de decide-single-kent han usado el mismo entorno de desarrollo con algunas variaciones. 3 de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. y el último miembro usa codespace que ofrece github para gestión de codigo en la nube. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
 
 Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:
 * Tener un sistema operativo Ubuntu, a ser posible en su versión 20.04 e instalado en el disco duro de nuestro ordenador
@@ -106,7 +106,7 @@ Para disponer de un entorno de desarrollo desde cero hay que realizar los siguie
 * Disponer de un editor de código, en nuestro caso Visual Studio Code
 * Tener instalado python y disponer de un entorno virtual creado
 * Cargar el entorno virtual de python para usarlo en el desarrollo
-* Instalar todos los requisitos del sistema mediante pip -r y el fichero requirements.txt
+* Instalar todos los requisitos del sistema mediante pip install -r y el fichero requirements.txt
 * Crear la base de datos y el usuario gestor de la base de datos
 * Crear la base de datos postgres y el usuario gestor de la base de datos
 * Configurar el local_settings de nuestro proyecto clonado con los datos de la base de datos creada
