@@ -8,7 +8,7 @@ Las ramas estarán en ingles, siguiendo uma estructura que ahora detallaremos:
 
 * **Una rama epic:** Con nombre de rama -> epic <br>En la que estarán todos los incrementos funcionales de las ramas de cada funcionalidad con algunos tests. Finalmente, esta rama se mergeará con la rama develop, en la que se volcará el proyecto con todas sus funcioanlidades operativas. esta rama recibirá merges únicamente desde las ramas de las funcionalidades. 
 
-* **Una rama develop:** Con nombre de rama -> develop <br>En la que estarán todos los incrementos funcionales de las ramas de cada funcionalidad ya terminados con todos los tests implementados como una versión estable del codigo. Finalmente, esta rama se mergeará con la rama master, en la que se volcará el proyecto con todas sus funcioanlidades operativas. esta rama recibirá merges únicamente desde las epic. 
+* **Una rama develop:** Con nombre de rama -> develop <br>En la que estarán todos los incrementos funcionales de las ramas de cada funcionalidad ya terminados con todos los tests implementados como una versión estable del codigo. Finalmente, esta rama se mergeará con la rama master, en la que se volcará el proyecto con todas sus funcioanlidades operativas. esta rama recibirá merges únicamente desde las epic. En caso de encontrar algún error de última hora, deberá ser reportado mediante una creación de incidencia y resuelto en una rama feature desde develop, antes de mergear el producto final a master.
 
 * **Una rama master:** Con nombre de rama -> master <br>En la cual está la versión estable de la aplicación y únicamente recibirá merges desde la rama develop.
 
