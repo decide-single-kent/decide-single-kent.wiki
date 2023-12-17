@@ -33,7 +33,7 @@ A través del workflow release creamos directamente las entregas y el empaquetad
 La descripción de las ramas del sistema se detalla [Gestión del código](https://github.com/decide-single-kent/decide-single-kent/wiki/Gesti%C3%B3n-del-c%C3%B3digo).
 
 **Merge de ramas**  
-Cada  miembro tendrá su rama personal y se harán pull-requests sobre la rama principal develop.
+Cada  miembro tendrá su rama personal y se harán pull-requests sobre la rama principal epic.
 
 
 ### 4. Herramientas utilizadas <a name="5"></a>
