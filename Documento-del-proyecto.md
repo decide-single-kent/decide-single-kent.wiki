@@ -42,7 +42,6 @@ Cada subsistema se encarga de una tarea concreta en el sistema de voto, aunque p
 
 A continuación, se muestra un esquema con la relación simplificada de cada subsistema: 
  
-[Esquema de subsistemas ]()
 
 ### Cambios desarrollados para el proyecto:  
 
