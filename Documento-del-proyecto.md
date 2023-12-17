@@ -1,5 +1,5 @@
 # Documento del proyecto
-* Grupo: 1 
+* Grupo: 1
 * Curso escolar: 2023/24
 * Asignatura: Evolución y Gestión de la Configuración
 
@@ -46,7 +46,9 @@ A continuación, se muestra un esquema con la relación simplificada de cada sub
 [Esquema de subsistemas ]()
 
 ### Cambios desarrollados para el proyecto:  
+
 Con decide-single-kent hemos llevado a cabo una evolución del proyecto Decide descrito anteriormente. Los cambios han sido realizados en los módulos de core, voting , comentarios , booth, census y visualizer, desarrollando las siguientes funcionalidades:  
+
 1. **Autenticación y registro a través de htmls.** Se han creado vistas estáticas con las que te puedes logar y registrar, de forma que se validan distintas restricciones en estos formularios.
 
 2. **Autenticación a través de htmls usando Google.** Se han creado vistas estáticas con las que te puedes logar usando tu correo electrónico de google , de forma que se validan distintas restricciones en estos formularios.
@@ -70,12 +72,17 @@ Con decide-single-kent hemos llevado a cabo una evolución del proyecto Decide d
 11. **Implementación de tests para varias funcionalidades.** Se han creado tests para evaluar y garantizar el correcto funcionamiento de diversas funcionalidades implementadas en el sistema.
 
 Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
-* **WhatsApp:** Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto.  
+
+* **WhatsApp:** Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto. 
+ 
 * **Discord:** A través de un servidor de esta herramienta, hemos realizado una serie de llamadas para solucionar las incidencias que nos han surgido durante el desarrollo del proyecto, consultar dudas al resto del equipo o intercambiar cualquier información relacionada con el proyecto.
+
 * **Issues:** Una vez definida la gestión de incidencias, se empezó a usar las propias herramientas que proporciona Github.
+
 * **Tablero:** Además de las issues, se empezó a usar el tablero.
 
 Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
+
 * **GitHub Actions:** Para la integración continua (ver sección Gestión de la construcción e integración continua).
 * **Codacy:** Para la gestión de la calidad. 
 * **Docker:** Para el despliegue de contenedores.
@@ -84,21 +91,22 @@ Además de emplear las herramientas hasta ahora nombradas, también hemos trabaj
 Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y cómo hemos abordado todo el ciclo hasta tener ese cambio en producción:
 
 1. Lo primero es asignar esta tarea a un miembro del equipo, y para ello se echa a suertes como se explicó anteriormente o se autoasigna si no es una de las funcionalidades pensadas inicialmente.
-2. Una vez que está asignada a un miembro, se crea una issue en el tablero de GitHub de github la persona a la que está asignada.
+2. Una vez que está asignada a un miembro, se crea una issue en el tablero de GitHub a la persona a la que está asignada.
 3. A continuación, se desarrolla dicha tarea y pasa a la parte de “In progress”.
 4. Una vez desarrollada esta tarea, se realiza un commit con el formato acordado (ver sección “Gestión del código fuente”).
 5. Después, se hace push a la rama correspondiente (la del miembro que ha desarrollado la funcionalidad) y se pasa esta issue a “Done”.
 6. A continuación, se siguen los pasos para integrar los cambios según la sección "Gestión del código fuente".
 
 ## Entorno de desarrollo<a name="id5">
-</a>Todos los miembros de decide-part-chihclana-2 han usado el mismo entorno de desarrllo con algunas variaciones. Cuatros de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. Otro miembro usa Ubuntu desde un disco duro externo y el último miembro usa WSL, una máquina virtual que emula Ubuntu sobre un sistema Windows 11. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
+</a>Todos los miembros de decide-single-kent han usado el mismo entorno de desarrllo con algunas variaciones. 3 de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. y el último miembro usa codespace que ofrece github para gestión de codigo en la nube. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
+
 Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:
 * Tener un sistema operativo Ubuntu, a ser posible en su versión 20.04 e instalado en el disco duro de nuestro ordenador
 * Tener git instalado y habernos clonado el repositorio
 * Disponer de un editor de código, en nuestro caso Visual Studio Code
 * Tener instalado python y disponer de un entorno virtual creado
 * Cargar el entorno virtual de python para usarlo en el desarrollo
-* Instalar todos los requisitos del sistema mediante pip y el fichero requirements.txt
+* Instalar todos los requisitos del sistema mediante pip -r y el fichero requirements.txt
 * Crear la base de datos y el usuario gestor de la base de datos
 * Crear la base de datos postgres y el usuario gestor de la base de datos
 * Configurar el local_settings de nuestro proyecto clonado con los datos de la base de datos creada
@@ -107,7 +115,7 @@ Para disponer de un entorno de desarrollo desde cero hay que realizar los siguie
 
 Las herramientas usadas han sido:
 * Ubuntu 20.04: como sistema operativo
-* WSL: como tecnología de virtualización de Ubuntu
+* codespace: como tecnología de virtualización en la nube
 * Git: como gestor del código
 * GitHub: como gestor del código en remoto
 * Visual Studio Code: como IDE
@@ -117,6 +125,6 @@ Las herramientas usadas han sido:
 * Selenium: como entorno de desarrollo de tests de vistas
 * Selenium IDE: como extensión para grabar los pasos de los tests de vistas
 
-## Conclusiones y trabajo futuro<a name="id6">
+## Conclusiones <a name="id6">
 </a>
 
