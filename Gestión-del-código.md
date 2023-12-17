@@ -18,14 +18,13 @@ Las ramas estarán en ingles, siguiendo uma estructura que ahora detallaremos:
 
 
 ## Plantilla para los commits, pull requests
-`<type>: <title>`<br>
+`<title>`<br>
  <br>
 `<body>`<br>
 
-`type: add, feat, fix, test`<br>
+`add, feat, fix, test`<br>
 `title: #issue-titulo_isssue`<br>
  
-* Type: se indica si el commit es para añadir código a una funcionalidad no terminada, una funcionalidad nueva, un arreglo en fallos de código o para incluir tests, respectivamente.
 * Title: Se presentará el mismo título a su issue correspondiente en el tablero del proyecto de Github, pero en inglés, ya que las issues las redactamos en español.
 * Body: Debe contar con un nivel de detalle suficiente como para que los demás miembros puedan comprender los cambios realizados. Es opcional, en caso de ser un cambio en el que leyendo el `<title> ` quede claro, no será necesario agregar un `<body> ` al commit.
 
