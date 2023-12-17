@@ -8,9 +8,8 @@
 1. [Resumen ejecutivo](#id1)
 2. [Indicadores del proyecto](#id2)
 3. [Descripción del sistema](#id3)
-4. [Visión global del proceso de desarrollo](#id4)
-5. [Entorno de desarrollo](#id5)
-6. [Conclusiones y trabajo futuro](#id6)
+4. [Entorno de desarrollo](#id4)
+5. [Conclusiones](#id5)
 
 ## Resumen ejecutivo<a name="id1"> 
 </a>Los nuevas funcionalidades que hemos decido implementar hacen que el sistema sea más fácil de comprender para las personas que hablan diferentes idiomas, además les permite visualizar con detalle los avances de las votaciones mediante las gráfiacas implementadas.
@@ -97,7 +96,7 @@ Para terminar, exponemos un ejemplo de un cambio propuesto para el sistema y có
 5. Después, se hace push a la rama correspondiente (la del miembro que ha desarrollado la funcionalidad) y se pasa esta issue a “Done”.
 6. A continuación, se siguen los pasos para integrar los cambios según la sección "Gestión del código fuente".
 
-## Entorno de desarrollo<a name="id5">
+## Entorno de desarrollo<a name="id4">
 </a>Todos los miembros de decide-single-kent han usado el mismo entorno de desarrllo con algunas variaciones. 3 de los integrante tiene como sistema operativo Ubuntu 20.04 instalado en una partición aparte de su ordenador. y el último miembro usa codespace que ofrece github para gestión de codigo en la nube. Todos los integrantes tiene instalado Git en sus dispositivos con el fin de poder trabajar en conjunto. El IDE usado por todos los miembros ha sido Visual Studio Code.
 
 Para disponer de un entorno de desarrollo desde cero hay que realizar los siguientes pasos:
@@ -125,7 +124,7 @@ Las herramientas usadas han sido:
 * Selenium: como entorno de desarrollo de tests de vistas
 * Selenium IDE: como extensión para grabar los pasos de los tests de vistas
 
-## Conclusiones <a name="id6">
+## Conclusiones <a name="id5">
 En conclusión, el sistema ha experimentado un significativo desarrollo y expansión para mejorar la experiencia del usuario y ofrecer nuevas funcionalidades. A continuación, se resumen algunas conclusiones clave:
 
 Ampliación de Funcionalidades: La adición de nuevas funcionalidades, como la detección de palabras inapropiadas, notificaciones por correo electrónico y mejoras en la visualización de resultados, ha enriquecido la plataforma y proporcionado a los usuarios herramientas más efectivas.
