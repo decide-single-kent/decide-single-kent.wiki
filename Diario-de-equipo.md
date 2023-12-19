@@ -6,21 +6,21 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) | - |
-| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) | - |
+| [ABULATIFA, MOHANAD JD ](https://github.com/mohanadabulatifa) | Alta |
+| [CASTELLANO ALONSO, ÁLVARO](https://github.com/alvarocastellano) | Alta |
 | [DEL RÍO PÉREZ, CARLOS](https://github.com/carlosdelrioperez) | - |
-| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) | - |
-| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) | - |
+| [MONTOYA ALBITRES, RONALD ALEXANDER](https://github.com/Ronald752) | Alta |
+| [VIDAL TÉVAR, GABRIEL](https://github.com/gabvidtev) | Alta |
 
 ## Enlaces de interés:
 * [Repositorio de código](https://github.com/decide-single-kent/decide-single-kent) 
 
 # Resumen de total de reuniones empleadas en el equipo
-* Total de reuniones: 4
-* Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 4
-* Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 3h 30m
+* Total de reuniones: 8
+* Total de reuniones presenciales: 1
+* Total de reuniones virtuales: 7
+* Total de tiempo empleado en reuniones presenciales: 1h 30m
+* Total de tiempo empleado en reuniones virtuales: 6h 15m
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
@@ -146,7 +146,7 @@ Lunes 27/11/ -> sala de la biblioteca
 * Fecha: 27/11/2023
 * Hora: 18:00
 * Lugar: Universidad de Sevilla
-* Duración: 1 h 18 minutos
+* Duración: 1 h 30 minutos
 * Asistentes: 
   * MOHANAD JD ABULATIFA
   * ÁLVARO CASTELLANO ALONSO
@@ -175,7 +175,7 @@ Lunes 27/11/ -> sala de la biblioteca
 * Fecha: 10/12/2023
 * Hora: 18:00
 * Lugar: Discord
-* Duración: 48 minutos
+* Duración: 1h
 * Asistentes: 
   * MOHANAD JD ABULATIFA
   * ÁLVARO CASTELLANO ALONSO
@@ -192,7 +192,7 @@ Lunes 27/11/ -> sala de la biblioteca
 * Fecha: 17/12/2023
 * Hora: 18:00
 * Lugar: Discord
-* Duración: 38 minutos
+* Duración: 1h
 * Asistentes: 
   * MOHANAD JD ABULATIFA
   * ÁLVARO CASTELLANO ALONSO
